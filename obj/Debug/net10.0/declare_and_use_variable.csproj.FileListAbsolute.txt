@@ -1,0 +1,14 @@
+C:\abdan\abdan\belajar_c#\declare_and_use_variable\bin\Debug\net10.0\declare_and_use_variable.exe
+C:\abdan\abdan\belajar_c#\declare_and_use_variable\bin\Debug\net10.0\declare_and_use_variable.deps.json
+C:\abdan\abdan\belajar_c#\declare_and_use_variable\bin\Debug\net10.0\declare_and_use_variable.runtimeconfig.json
+C:\abdan\abdan\belajar_c#\declare_and_use_variable\bin\Debug\net10.0\declare_and_use_variable.dll
+C:\abdan\abdan\belajar_c#\declare_and_use_variable\bin\Debug\net10.0\declare_and_use_variable.pdb
+C:\abdan\abdan\belajar_c#\declare_and_use_variable\obj\Debug\net10.0\declare_and_use_variable.GeneratedMSBuildEditorConfig.editorconfig
+C:\abdan\abdan\belajar_c#\declare_and_use_variable\obj\Debug\net10.0\declare_and_use_variable.AssemblyInfoInputs.cache
+C:\abdan\abdan\belajar_c#\declare_and_use_variable\obj\Debug\net10.0\declare_and_use_variable.AssemblyInfo.cs
+C:\abdan\abdan\belajar_c#\declare_and_use_variable\obj\Debug\net10.0\declare_and_use_variable.csproj.CoreCompileInputs.cache
+C:\abdan\abdan\belajar_c#\declare_and_use_variable\obj\Debug\net10.0\declare_and_use_variable.dll
+C:\abdan\abdan\belajar_c#\declare_and_use_variable\obj\Debug\net10.0\refint\declare_and_use_variable.dll
+C:\abdan\abdan\belajar_c#\declare_and_use_variable\obj\Debug\net10.0\declare_and_use_variable.pdb
+C:\abdan\abdan\belajar_c#\declare_and_use_variable\obj\Debug\net10.0\declare_and_use_variable.genruntimeconfig.cache
+C:\abdan\abdan\belajar_c#\declare_and_use_variable\obj\Debug\net10.0\ref\declare_and_use_variable.dll

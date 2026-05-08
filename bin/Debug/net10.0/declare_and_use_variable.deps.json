@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "declare_and_use_variable/1.0.0": {
+        "runtime": {
+          "declare_and_use_variable.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "declare_and_use_variable/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
